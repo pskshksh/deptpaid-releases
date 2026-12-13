@@ -11,7 +11,7 @@ This repository holds its installers: open a version to download the one for you
 | | Version | Published |
 | --- | --- | --- |
 | Stable | Not released yet | |
-| Beta | Same as stable | |
+| Beta | [2026.1213.1-beta.1](https://github.com/pskshksh/deptpaid-releases/releases/tag/v2026.1213.1-beta.1) | 2026-12-13 |
 
 A version is its release date: 2026.1213.1 is the first release of 13 December 2026. Betas
 bring what is coming earlier and may contain mistakes; the app offers them only once
