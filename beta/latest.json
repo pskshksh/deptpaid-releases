@@ -1,43 +1,43 @@
 {
-  "version": "2026.1213.1-beta.2",
-  "notes": "### Bug fixes\n\n- ad-hoc sign the macOS app, so a downloaded copy isn't called damaged\n",
-  "pub_date": "2026-12-13T21:48:17Z",
+  "version": "2026.1213.1-beta.3",
+  "notes": "### Performance\n\n- load each screen's code when it is first opened\n- send each invoice's description and total with the list\n- compile the release for the smallest code\n",
+  "pub_date": "2026-12-13T22:23:38Z",
   "platforms": {
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS3duQ2FrU2lHQkVFNlc4SXhCVW01RVZHa0lONThPUWYvWlBMOGJaL1BJdWdUdlRTUGY2ZTVVcWJCS3RhVnh1Lzd3SEIycmI0RVNJc3FZRHk4VVNSZE94NmRZQ1J5YVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTk4Mjk0CWZpbGU6RG9oYWVyaXNfMjAyNi4xMjEzLjEtYmV0YS4yX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MjAyNi4xMjEzLjEtYmV0YS4yCms4a0dZTi8xZTBNZmdNQ1h6VUE4V2RNMFhPa1c1V21McGhBM0NMQis2YjI1a2tvbEo4SHlPYXlFeVUxWVBEZjV2MEtMNmw4UkpsOHk0Wk52dEhvcUR3PT0K",
-      "url": "https://github.com/pskshksh/deptpaid-releases/releases/download/v2026.1213.1-beta.2/Dohaeris_2026.1213.1-beta.2_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS3duQ2FrU2lHQkpGNFdkRDZ1R0NmajRmbkdJeXR4cTJQaXRGVWx0d2t3TW55elR0cnUyZEh4Y0Y4Y3J5TjdpMTErYWhrRWxLVFRvTWFncnBMeGJMb3gySjBCS0dTMXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjAwNDk3CWZpbGU6RG9oYWVyaXNfMjAyNi4xMjEzLjEtYmV0YS4zX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MjAyNi4xMjEzLjEtYmV0YS4zCnlVaVZNQ2tXdE92K1JoNG9kOXFucFJqdHdoRVFFSm5kbGZDMW9CSCtMUnJIdTdIczdMRXFkWHUxZTVxalFtSFp1bVR6WDlJUmJNVTNvTFlGYkQ4cEFnPT0K",
+      "url": "https://github.com/pskshksh/deptpaid-releases/releases/download/v2026.1213.1-beta.3/Dohaeris_2026.1213.1-beta.3_amd64.AppImage"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS3duQ2FrU2lHQkVFNlc4SXhCVW01RVZHa0lONThPUWYvWlBMOGJaL1BJdWdUdlRTUGY2ZTVVcWJCS3RhVnh1Lzd3SEIycmI0RVNJc3FZRHk4VVNSZE94NmRZQ1J5YVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTk4Mjk0CWZpbGU6RG9oYWVyaXNfMjAyNi4xMjEzLjEtYmV0YS4yX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MjAyNi4xMjEzLjEtYmV0YS4yCms4a0dZTi8xZTBNZmdNQ1h6VUE4V2RNMFhPa1c1V21McGhBM0NMQis2YjI1a2tvbEo4SHlPYXlFeVUxWVBEZjV2MEtMNmw4UkpsOHk0Wk52dEhvcUR3PT0K",
-      "url": "https://github.com/pskshksh/deptpaid-releases/releases/download/v2026.1213.1-beta.2/Dohaeris_2026.1213.1-beta.2_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS3duQ2FrU2lHQkpGNFdkRDZ1R0NmajRmbkdJeXR4cTJQaXRGVWx0d2t3TW55elR0cnUyZEh4Y0Y4Y3J5TjdpMTErYWhrRWxLVFRvTWFncnBMeGJMb3gySjBCS0dTMXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjAwNDk3CWZpbGU6RG9oYWVyaXNfMjAyNi4xMjEzLjEtYmV0YS4zX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MjAyNi4xMjEzLjEtYmV0YS4zCnlVaVZNQ2tXdE92K1JoNG9kOXFucFJqdHdoRVFFSm5kbGZDMW9CSCtMUnJIdTdIczdMRXFkWHUxZTVxalFtSFp1bVR6WDlJUmJNVTNvTFlGYkQ4cEFnPT0K",
+      "url": "https://github.com/pskshksh/deptpaid-releases/releases/download/v2026.1213.1-beta.3/Dohaeris_2026.1213.1-beta.3_amd64.AppImage"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS3duQ2FrU2lHQkF1cU5lSStjWldtTHpHR2R3K0xUNHJuZUlCT21leFZDQTRXeXVVS1h3QzBRbU1ya2NqeURvbExZWW5FaTJNVk9JY2crU2MwVENmN215c0NKQlNoMkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTk4Mjk0CWZpbGU6RG9oYWVyaXNfMjAyNi4xMjEzLjEtYmV0YS4yX2FtZDY0LmRlYgl2ZXJzaW9uOjIwMjYuMTIxMy4xLWJldGEuMgoyb0VOdm5LNzgxWW9Ga0RUbWtOKzVRSGdiOGVuNjlnM3NjWHBYcWdOKy9oS1NyNjdiclFiWDl6L2h2WDB0SzdBZEJHaUdwNjQ4R0lSU3l0cWFhTDRBZz09Cg==",
-      "url": "https://github.com/pskshksh/deptpaid-releases/releases/download/v2026.1213.1-beta.2/Dohaeris_2026.1213.1-beta.2_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS3duQ2FrU2lHQkFwWjVzcTN4VkJPZEVJdEVyWTVtSFg1VTdyUmFFbTI1dm5ObjlKOTdGcHVsY3dSZWJ1dU1id1hsNDNzOWY5K2tOOFh3Z0NZUmMvQ1RXc1ZhdDJPeFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjAwNDk3CWZpbGU6RG9oYWVyaXNfMjAyNi4xMjEzLjEtYmV0YS4zX2FtZDY0LmRlYgl2ZXJzaW9uOjIwMjYuMTIxMy4xLWJldGEuMwprQzFHQ2RVSFpxYlBTN2M0ZHc2MnhDQVc0akYyY3EvUmJ2UGhubzBYWXhWb1ltN3dYMVUvd1JKVXhXWG5CZysxd05vR2NrYkJUVXJZREpVMEFheC9Cdz09Cg==",
+      "url": "https://github.com/pskshksh/deptpaid-releases/releases/download/v2026.1213.1-beta.3/Dohaeris_2026.1213.1-beta.3_amd64.deb"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS3duQ2FrU2lHQkJDYXJzRlFVN1dmZGR6R2NIT0VpRWxNTTdYSnVQaGdleHNibzBzeDVEUG5oREk3MWNyZkk0d291WllSTmNpbjVZTEJXeUNvMkplU3Y2aDc3dmUvaXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTk4NDgyCWZpbGU6RG9oYWVyaXNfMjAyNi4xMjEzLjEtYmV0YS4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyMDI2LjEyMTMuMS1iZXRhLjIKR1JGL3g1cmswQm5iZFZXVzh5bllVZzlneW1jZU40K005RER3RlNtdGFjaDFSMHlkNVlUc0x5eUEwYUVkbWduZUhxZStwWGM1bjlXQUJDaTE2bUd2QXc9PQo=",
-      "url": "https://github.com/pskshksh/deptpaid-releases/releases/download/v2026.1213.1-beta.2/Dohaeris_2026.1213.1-beta.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS3duQ2FrU2lHQlB3Y1o0UHpDRC8rYkdMVXZDWTF0bGd0SGJJRTlWN3F0NEY3eGpXcU5Fb0JZOXpBM2hlV3JVdlFFd0g2UjRodGt2RUtIWWhQRFVWSG5RbGgzLzIwd2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjAwNjAxCWZpbGU6RG9oYWVyaXNfMjAyNi4xMjEzLjEtYmV0YS4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyMDI2LjEyMTMuMS1iZXRhLjMKZTBXY3lxMmZiNmhieWVqOWhOQVpScC8yYVh2RkxMZDcwMjBFS2p1cjZJbXBnY0duMkJzc2RKUW9SVEJqRTRTWnJWRmEwa2h6NGh5d3lSa2lzWWJ4Q0E9PQo=",
+      "url": "https://github.com/pskshksh/deptpaid-releases/releases/download/v2026.1213.1-beta.3/Dohaeris_2026.1213.1-beta.3_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS3duQ2FrU2lHQkJDYXJzRlFVN1dmZGR6R2NIT0VpRWxNTTdYSnVQaGdleHNibzBzeDVEUG5oREk3MWNyZkk0d291WllSTmNpbjVZTEJXeUNvMkplU3Y2aDc3dmUvaXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTk4NDgyCWZpbGU6RG9oYWVyaXNfMjAyNi4xMjEzLjEtYmV0YS4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyMDI2LjEyMTMuMS1iZXRhLjIKR1JGL3g1cmswQm5iZFZXVzh5bllVZzlneW1jZU40K005RER3RlNtdGFjaDFSMHlkNVlUc0x5eUEwYUVkbWduZUhxZStwWGM1bjlXQUJDaTE2bUd2QXc9PQo=",
-      "url": "https://github.com/pskshksh/deptpaid-releases/releases/download/v2026.1213.1-beta.2/Dohaeris_2026.1213.1-beta.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS3duQ2FrU2lHQlB3Y1o0UHpDRC8rYkdMVXZDWTF0bGd0SGJJRTlWN3F0NEY3eGpXcU5Fb0JZOXpBM2hlV3JVdlFFd0g2UjRodGt2RUtIWWhQRFVWSG5RbGgzLzIwd2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjAwNjAxCWZpbGU6RG9oYWVyaXNfMjAyNi4xMjEzLjEtYmV0YS4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyMDI2LjEyMTMuMS1iZXRhLjMKZTBXY3lxMmZiNmhieWVqOWhOQVpScC8yYVh2RkxMZDcwMjBFS2p1cjZJbXBnY0duMkJzc2RKUW9SVEJqRTRTWnJWRmEwa2h6NGh5d3lSa2lzWWJ4Q0E9PQo=",
+      "url": "https://github.com/pskshksh/deptpaid-releases/releases/download/v2026.1213.1-beta.3/Dohaeris_2026.1213.1-beta.3_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS3duQ2FrU2lHQk5uMTF4a1Q5OFN6LzZpTUJDaFpRWFhwb1VGdHV0UzFsZWdtMmZPOTY1SFRHNDVqWGdBcStaQlhJcmEvZmtNcDFEbmsxRHh2ZWhydEc4NXU1YTlxZlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTk4MTY5CWZpbGU6RG9oYWVyaXMuYXBwLnRhci5negl2ZXJzaW9uOjIwMjYuMTIxMy4xLWJldGEuMgpIZHFlU0FqbGQ4K3pWc1RNZFFua0ZSamJZd0dRb0F2Q2dEOW5UYmNUU0hPSkNmOHFHMGtSQ0RnOWcyMXh1VG1HNnFZZlFKbllRd2pTTVlsY3pEZERDdz09Cg==",
-      "url": "https://github.com/pskshksh/deptpaid-releases/releases/download/v2026.1213.1-beta.2/Dohaeris_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS3duQ2FrU2lHQkxiZjhuR2R5RER6MEhnZ2p6YjRTcFVid1lXSEpHMGh1eWFrc0RPOUx2bFpBVkwrb0NVNm5hd2pCOGlQZ1NmekIrK1Z1ajh6amFBQWo4Y1hjYW81UGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjAwMTUwCWZpbGU6RG9oYWVyaXMuYXBwLnRhci5negl2ZXJzaW9uOjIwMjYuMTIxMy4xLWJldGEuMwo1cytRM2pQSGp3MGFvVlRnV0dQa2pRWGZxVElGQVhhKzY4M2VneDduYktpTTFTMENKWkhRdEpvbDhLRFFmSVE0RlhiTWtXU0dMck1ZQ1lkMHFTcnpBUT09Cg==",
+      "url": "https://github.com/pskshksh/deptpaid-releases/releases/download/v2026.1213.1-beta.3/Dohaeris_aarch64.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS3duQ2FrU2lHQk5uMTF4a1Q5OFN6LzZpTUJDaFpRWFhwb1VGdHV0UzFsZWdtMmZPOTY1SFRHNDVqWGdBcStaQlhJcmEvZmtNcDFEbmsxRHh2ZWhydEc4NXU1YTlxZlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTk4MTY5CWZpbGU6RG9oYWVyaXMuYXBwLnRhci5negl2ZXJzaW9uOjIwMjYuMTIxMy4xLWJldGEuMgpIZHFlU0FqbGQ4K3pWc1RNZFFua0ZSamJZd0dRb0F2Q2dEOW5UYmNUU0hPSkNmOHFHMGtSQ0RnOWcyMXh1VG1HNnFZZlFKbllRd2pTTVlsY3pEZERDdz09Cg==",
-      "url": "https://github.com/pskshksh/deptpaid-releases/releases/download/v2026.1213.1-beta.2/Dohaeris_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS3duQ2FrU2lHQkxiZjhuR2R5RER6MEhnZ2p6YjRTcFVid1lXSEpHMGh1eWFrc0RPOUx2bFpBVkwrb0NVNm5hd2pCOGlQZ1NmekIrK1Z1ajh6amFBQWo4Y1hjYW81UGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjAwMTUwCWZpbGU6RG9oYWVyaXMuYXBwLnRhci5negl2ZXJzaW9uOjIwMjYuMTIxMy4xLWJldGEuMwo1cytRM2pQSGp3MGFvVlRnV0dQa2pRWGZxVElGQVhhKzY4M2VneDduYktpTTFTMENKWkhRdEpvbDhLRFFmSVE0RlhiTWtXU0dMck1ZQ1lkMHFTcnpBUT09Cg==",
+      "url": "https://github.com/pskshksh/deptpaid-releases/releases/download/v2026.1213.1-beta.3/Dohaeris_aarch64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS3duQ2FrU2lHQkpaWWQvaklXRGZtaUNoVHRyU2E2ZnJpMVl1RjlNb2lxdXZHVUxKbWRxV1ArUk0ybGIrdTlXQW1QTWdRaVR0bW56WWorSFFzWGtOeFFZM0hHSlVVUlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTk4MTYwCWZpbGU6RG9oYWVyaXMuYXBwLnRhci5negl2ZXJzaW9uOjIwMjYuMTIxMy4xLWJldGEuMgpJN0g2TEZNbzcyV1YvZmFNZHVnV3ZvNWZDWjkzd1BBbkN0Q0p2dDJTWXh6VjRwY3dZekRhbEFEaXIyamZWdW5KRFdzMWRKVDQrRnJqNFF4S2pid3BDQT09Cg==",
-      "url": "https://github.com/pskshksh/deptpaid-releases/releases/download/v2026.1213.1-beta.2/Dohaeris_x64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS3duQ2FrU2lHQkdpZjk0am1zeGZyY00rOXJETHZEeHhjd2xUVFFhYWd0Sk5NOGNLMEpwNk96MXY2VnVweVFQbnN6Mno3YVIwWEcxbTVEcVpIbjhvQk5yRncwVm1vUGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjAwMTM5CWZpbGU6RG9oYWVyaXMuYXBwLnRhci5negl2ZXJzaW9uOjIwMjYuMTIxMy4xLWJldGEuMwp4cmZiTjlFYmVKd3JPT1VYMHFqL1l1N3RkVUhWUFErL3BNNDlmYXBiSXFDcEhVR0RKalJzNm4vdnZhNE56UnJ5a29vVFBQZUlhRVlRTldIT3JURVRBdz09Cg==",
+      "url": "https://github.com/pskshksh/deptpaid-releases/releases/download/v2026.1213.1-beta.3/Dohaeris_x64.app.tar.gz"
     },
     "darwin-x86_64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS3duQ2FrU2lHQkpaWWQvaklXRGZtaUNoVHRyU2E2ZnJpMVl1RjlNb2lxdXZHVUxKbWRxV1ArUk0ybGIrdTlXQW1QTWdRaVR0bW56WWorSFFzWGtOeFFZM0hHSlVVUlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTk4MTYwCWZpbGU6RG9oYWVyaXMuYXBwLnRhci5negl2ZXJzaW9uOjIwMjYuMTIxMy4xLWJldGEuMgpJN0g2TEZNbzcyV1YvZmFNZHVnV3ZvNWZDWjkzd1BBbkN0Q0p2dDJTWXh6VjRwY3dZekRhbEFEaXIyamZWdW5KRFdzMWRKVDQrRnJqNFF4S2pid3BDQT09Cg==",
-      "url": "https://github.com/pskshksh/deptpaid-releases/releases/download/v2026.1213.1-beta.2/Dohaeris_x64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS3duQ2FrU2lHQkdpZjk0am1zeGZyY00rOXJETHZEeHhjd2xUVFFhYWd0Sk5NOGNLMEpwNk96MXY2VnVweVFQbnN6Mno3YVIwWEcxbTVEcVpIbjhvQk5yRncwVm1vUGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjAwMTM5CWZpbGU6RG9oYWVyaXMuYXBwLnRhci5negl2ZXJzaW9uOjIwMjYuMTIxMy4xLWJldGEuMwp4cmZiTjlFYmVKd3JPT1VYMHFqL1l1N3RkVUhWUFErL3BNNDlmYXBiSXFDcEhVR0RKalJzNm4vdnZhNE56UnJ5a29vVFBQZUlhRVlRTldIT3JURVRBdz09Cg==",
+      "url": "https://github.com/pskshksh/deptpaid-releases/releases/download/v2026.1213.1-beta.3/Dohaeris_x64.app.tar.gz"
     }
   }
 }
